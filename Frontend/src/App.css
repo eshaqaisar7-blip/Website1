@@ -1,0 +1,11 @@
+.name{
+    /* horizontal vertical blur color */
+    text-shadow: 4px 4px 3px blue;
+}
+.skill{
+    /* horizontal vertical blur color */
+    text-shadow: 3px 3px 2px white;
+}
+label{
+    text-shadow: 4px 0px 4px black;
+}
